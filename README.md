@@ -60,7 +60,7 @@ Do **not** ship a build produced only by `npm run dev` / `npm run dev:firefox` â
 
 - Chrome package / extension name: **kenat_chrome_extention**
 - Firefox package name: **kenat_extension**
-- Version: **1.0.0**
+- Version: **1.1.0**
 
 ## Privacy
 

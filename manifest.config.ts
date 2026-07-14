@@ -3,7 +3,7 @@ import { defineManifest } from '@crxjs/vite-plugin'
 export default defineManifest({
   manifest_version: 3,
   name: 'kenat_chrome_extention',
-  version: '1.0.0',
+  version: '1.1.0',
   description:
     'Kenat new tab — Ethiopian calendar, Geez clock, weather, agenda, todos, countdowns, and search.',
   chrome_url_overrides: {

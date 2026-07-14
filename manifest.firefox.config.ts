@@ -3,7 +3,7 @@ import { defineManifest } from '@crxjs/vite-plugin'
 export default defineManifest({
   manifest_version: 3, // Firefox requires this
   name: 'kenat_extension',
-  version: '1.0.0',
+  version: '1.1.0',
   description:
     'Kenat new tab — Ethiopian calendar, Geez clock, weather, agenda, todos, countdowns, and search.',
   browser_specific_settings: {

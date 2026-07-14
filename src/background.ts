@@ -34,7 +34,7 @@ async function fetchQuoteUpstream(): Promise<Quote | null> {
   }
 }
 
-ext?.runtime.onMessage.addListener((message, _sender, sendResponse) => {
+ext?.runtime?.onMessage?.addListener((message, _sender, sendResponse) => {
   if (!message || typeof message.type !== 'string') return undefined
 
   if (message.type === 'SEARCH_SUGGEST') {

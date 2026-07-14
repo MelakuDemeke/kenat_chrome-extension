@@ -92,7 +92,9 @@ export default defineConfig(({ mode }) => {
       },
     },
     build: {
-      outDir: isFirefox ? 'dist/firefox' : 'dist',
+      // Keep Chrome and Firefox packages sibling so neither nests inside the other.
+      outDir: isFirefox ? 'dist/firefox' : 'dist/chrome',
+      emptyOutDir: true,
     },
   }
 })
